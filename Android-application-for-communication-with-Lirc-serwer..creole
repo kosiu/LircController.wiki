@@ -1,13 +1,14 @@
 =About=
-This is my very first program in Java! It’s Android application which allows you sending signals to [http://lirc.org Lirc] server through WiFi network.
+This is my very first program in Java! It’s Android application which allows you sending signals to 
+[http://lirc.org Lirc] server through WiFi network.
 
-https://lh6.googleusercontent.com/_PASKd_9spQU/Tc_H7HfCQqI/AAAAAAAACDg/5c37ocWlifU/s288/ButtonsView.png
+{{https://lh6.googleusercontent.com/_PASKd_9spQU/Tc_H7HfCQqI/AAAAAAAACDg/5c37ocWlifU/s288/ButtonsView.png|ButtonsView}}
 
-https://lh3.googleusercontent.com/_PASKd_9spQU/Tc_H_GljjUI/AAAAAAAACDk/xstVeTHMeag/s288/PreferencesMain.png 
+{{https://lh3.googleusercontent.com/_PASKd_9spQU/Tc_H_GljjUI/AAAAAAAACDk/xstVeTHMeag/s288/PreferencesMain.png|PreferencesMain}} 
 
-https://lh6.googleusercontent.com/_PASKd_9spQU/Tc_IBuYsjrI/AAAAAAAACDo/Jhe3s_RKlbw/s288/PreferencesTab.png
+{{https://lh6.googleusercontent.com/_PASKd_9spQU/Tc_IBuYsjrI/AAAAAAAACDo/Jhe3s_RKlbw/s288/PreferencesTab.png|PreferencesTab}}
 
-https://lh4.googleusercontent.com/_PASKd_9spQU/TdYPr7AKkqI/AAAAAAAACEA/1gNyh36W7Xg/s288/device.png
+{{https://lh4.googleusercontent.com/_PASKd_9spQU/TdYPr7AKkqI/AAAAAAAACEA/1gNyh36W7Xg/s288/device.png|device}}
 
 =Source code=
 Source code is available at Gitorious repository: http://gitorious.org/lirccontroller
