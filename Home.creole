@@ -7,8 +7,6 @@ This is my very first program in Java! It’s Android application which allows y
 {{https://lh6.googleusercontent.com/_PASKd_9spQU/Tc_IBuYsjrI/AAAAAAAACDo/Jhe3s_RKlbw/s288/PreferencesTab.png|PreferencesTab}}
 {{https://lh4.googleusercontent.com/_PASKd_9spQU/TdYPr7AKkqI/AAAAAAAACEA/1gNyh36W7Xg/s288/device.png|device}}
 
-=Source code=
-Source code is available at Gitorious repository: http://gitorious.org/lirccontroller
 =Installation=
 
 ===Lirc server installation===
